@@ -1,0 +1,421 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable,array,graphicx,caption}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{microtype}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\captionsetup{hypcap=false,font=small,labelfont=bf,justification=raggedright,singlelinecheck=false}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\ro}{\operatorname{RoSQS}}
+\newcommand{\typ}{\operatorname{type}}
+\title{Rotational Steiner quadruple systems of orders 86 and 98}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}}
+\date{27 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Explicit base blocks give Steiner quadruple systems on 86 and 98 points
+with an automorphism cycling all but one point. One family of blocks
+accounts for all arithmetic progressions and all triples through the
+fixed point. A second family, closed under negation, covers the rest. A separate construction on $98$ points also admits multiplication by $35$ on the cyclic coordinates. It uses eleven finite quadruples and the cube roots of unity modulo $97$.
+\end{abstract}
+
+\section{Introduction}\label{sec:s0}
+\leavevmode\phantomsection\label{def:d1}A Steiner quadruple system of order $v$ is a family of four-element
+subsets of a $v$-set in which every three-element subset lies in exactly
+one block. It is rotational if an automorphism cycles $v-1$ points.
+Kiermaier, Kr\v cadinac and Wassermann \cite[Section~2]{KKW} give
+rotational systems of orders 46 and 92, leaving 56, 70, 82, 86 and 98
+from their list of seven orders below 100.
+
+The existence question is recorded in \cite[Section~2]{KKW} in the form of a list,
+\begin{quote}
+\lq\lq For RoSQS$(v)$, there were seven open values below 100: $v=46,56,70,82,86,92$, and $98$\rq\rq.
+\end{quote}
+\leavevmode\phantomsection\label{def:d2}We write $\ro(v)$ for a rotational system of order $v$.
+
+\begin{theorem}
+\leavevmode\phantomsection\label{def:d3}For each $n\in\{85,97\}$ there exists a family of four-element subsets
+of $(\Z/n\Z)\cup\{\infty\}$, invariant under addition of $1$ modulo $n$
+with $\infty$ fixed, in which each three-element subset lies in
+exactly one member.
+\end{theorem}
+
+We give two descriptions by orbits. In the first, cyclic gaps certify coverage at both orders. In the second we impose an extra automorphism at order $98$ and distinguish triples by the square class of an affine change of coordinates. We make no assertion about isomorphism between the two systems of order $98$.
+
+\section{The orbit criterion}\label{sec:s1252}
+\leavevmode\phantomsection\label{def:d4}A translation acts on finite points by $x\mapsto x+t$ and fixes
+$\infty$. A face is a three-element subset of a block. \phantomsection\label{def:d5}For a finite face with representatives $x<y<z$ in $[0,n-1]$, let its key be the
+lexicographically least cyclic rotation of
+\[
+ (y-x,z-y,n+x-z).
+\]
+\leavevmode\phantomsection\label{def:d6}For a face $\{x,y,\infty\}$ with $x<y$, its key is
+$\min(y-x,n+x-y)$. These two types of keys are distinct.
+\begin{lemma}
+Suppose $n\ge5$ is coprime to $6$. A set of representatives of distinct
+block orbits gives a rotational system by translation if and only if
+the multiset of keys of its faces contains each possible key exactly once.
+\end{lemma}
+\begin{proof}
+No nonzero translation stabilizes a triple or a block. Its finite cycles
+all have length at least five. Two finite triples are translates precisely
+when, starting at suitable points, their three clockwise gaps agree.
+For a triple through $\infty$ the two finite points can be interchanged,
+giving the shorter distance as complete invariant. Thus a representative
+face runs once through its entire triple orbit. Two faces with the same
+key would cover the same triple in distinct developed blocks, since block
+orbits are distinct and block stabilizers are trivial. Conversely, one
+face per key gives precisely one incidence at each triple.
+\end{proof}
+
+\section{Construction}\label{sec:s2564}
+\leavevmode\phantomsection\label{def:d7}For a point set $Q$ let $[Q]$ denote its translation orbit. \phantomsection\label{def:d8}A seed
+$a\ b\ c$ denotes $Q=\{0,a,b,c\}$, with a star denoting $\infty$.
+\leavevmode\phantomsection\label{def:d9}Multiplication by a unit fixes $\infty$. Put
+\[
+ H_{85}=\{1,13\},\qquad
+ H_{97}=\{1,8,12,18,19,20,22,27,28,30,33,34,42,45,46,47\}.
+\]
+\leavevmode\phantomsection\label{def:d10}For each $n$, take the following two sets of block orbits, suppressing
+repetitions within each set.
+\[
+ \mathcal A_n=\{[hQ]:Q\in A_n,\ h\in H_n\},\qquad
+ \mathcal B_n=\{[hQ]:Q\in B_n,\ h\in H_n\cup(-H_n)\}.
+\]
+Here $A_n,B_n$ are the seed lists below. Each group of three entries
+between double spaces is a single seed.
+
+\medskip\noindent $A_{85}$\par
+\begin{verbatim}
+2 61 74  2 26 60  17 34 58  2 13 27  3 14 27  3 17 61
+3 30 71  3 58 74  11 27 71  14 30 55  25 59 *  5 16 79
+5 11 63  6 33 59  5 21 27  5 58 64  5 26 53  5 37 48
+5 42 69  5 32 74  11 33 *  10 42 65  10 20 53  10 30 52
+1 21 64  2 32 65  1 63 65  2 33 64  1 31 33  1 23 55
+1 22 53  20 43 *  4 12 20  4 24 69  4 65 73  4 16 45
+12 28 56  4 61 77  4 28 44  16 56 *  1 42 45  3 45 76
+6 12 43  6 45 54  2 39 45  1 44 46  1 39 41  1 9 47
+2 40 48  1 40 77  3 12 *  7 32 67  7 25 46  7 39 57
+7 28 53  4 25 32  4 57 71  14 39 67  4 18 64  7 35 *
+8 27 60  1 67 76  8 66 76  1 10 68  8 17 35  8 25 58
+8 33 50  8 26 43  1 43 60  1 18 26  1 19 *
+\end{verbatim}
+\noindent $B_{85}$\par
+\begin{verbatim}
+4 23 27  2 29 52  6 17 23  1 11 56  10 21 31  3 8 11
+2 30 57  6 31 42  8 18 75  6 18 73  8 36 57  5 23 28
+2 16 18  5 14 76  8 32 61  9 32 41  1 24 25  12 36 48
+2 24 49  3 34 52  1 3 35  4 36 53  6 38 44  1 4 29
+9 25 34  1 32 48  16 34 50  1 17 69  1 16 37  2 25 44
+2 5 7  6 35 41  18 41 62  8 29 64  3 7 42  3 38 41
+4 42 47  1 36 50  2 19 68  2 12 37  4 10 79  8 30 38
+1 5 34  2 6 8  4 14 75  2 10 73  2 31 56  12 34 63
+6 25 62  6 34 40  6 28 63  1 13 73  1 6 78  5 12 78
+3 22 25  3 23 31  3 20 48  3 37 51  5 17 22  10 41 51
+5 15 20  5 30 35  10 25 70
+\end{verbatim}
+\noindent $A_{97}$\par
+\begin{verbatim}
+1 2 12  2 87 92  2 7 10  3 8 93  1 4 8  1 86 94
+1 87 90  2 89 *
+\end{verbatim}
+\noindent $B_{97}$\par
+\begin{verbatim}
+1 3 95  1 38 60  1 7 91  1 29 69  1 6 92  1 30 31
+1 19 20  1 32 66  1 5 35  1 22 23  2 9 11  1 14 84
+1 10 15  1 25 26  2 23 76  4 10 14
+\end{verbatim}
+
+\begin{proof}[Proof of the theorem]
+Both moduli are coprime to $6$, and the displayed multipliers are units
+since $13^2\equiv-1\pmod {85}$ and $97$ is prime.
+The table gives the number of block orbits, the number
+through $\infty$, the number of distinct finite keys, the number among
+these with two equal gaps, and the number of distinct distance keys.
+The union rows count keys after combining the families.
+\[
+\begin{array}{c|rrrrr}
+&\text{orbits}&\text{through }\infty&\text{finite}&
+  \text{equal gaps}&\text{distances}\\\hline
+\mathcal A_{85}&142&14&526&42&42\\
+\mathcal B_{85}&159&0&636&0&0\\
+\text{union}&301&14&1162&42&42\\\hline
+\mathcal A_{97}&128&16&464&48&48\\
+\mathcal B_{97}&264&0&1056&0&0\\
+\text{union}&392&16&1520&48&48
+\end{array}
+\]
+The following rules give the arithmetic for every row.
+\leavevmode\phantomsection\label{def:d11}Represent $[Q]$ by the least sorted tuple among $Q-t$ for finite
+$t\in Q$, writing $n$ for $\infty$. Each such tuple starts with $0$.
+Initialize two empty sets for the row, one for finite keys and one
+for distances. For every distinct tuple insert the following gap
+triples, each replaced by its least rotation, and the indicated distances.
+\begin{itemize}
+\item \phantomsection\label{def:d12}For $(0,x,y,z)$ with $z<n$, put
+$(a,b,c,d)=(x,y-x,z-y,n-z)$. The four gap triples are
+\[
+(a+b,c,d),\quad (a,b+c,d),\quad (a,b,c+d),\quad(b,c,d+a).
+\]
+\item For $(0,x,y,n)$ put $(a,b,c)=(x,y-x,n-y)$. Insert $(a,b,c)$
+and the three distances $\min(h,n-h)$ for $h=a,b,c$.
+\end{itemize}
+For instance the first seed of $A_{85}$ has gaps $(2,59,13,11)$.
+Merging adjacent gaps gives four keys, represented before rotation
+by $(61,13,11),(2,72,11),(2,59,24),(59,13,13)$.
+There are $\binom{n-1}{2}/3$ finite keys since the
+positive compositions of $n$ into three parts have cyclic orbits of
+size three. The possible distances are $1,\ldots,(n-1)/2$.
+For each union both key sets attain these sizes. Their sum equals
+four times the number of block orbits, so no key repeats. The lemma
+gives the asserted system.
+\end{proof}
+
+\section{Opposite orbits}\label{sec:s6772}
+\leavevmode\phantomsection\label{def:d13}A finite triple orbit fixed by negation contains a progression
+$\{-d,0,d\}$. Indeed a map $x\mapsto u-x$ preserving the triple
+has just one fixed point on it, because $2$ is invertible, and it
+exchanges the other two points. Conversely every such progression has
+a self-opposite orbit. These are exactly the keys with two equal gaps.
+Thus the first family accounts for all self-opposite orbits.
+The remaining keys occur in pairs interchanged by negation.
+\leavevmode\phantomsection\label{def:d14}A parallelogram $\{0,a,b,a+b\}$ with four distinct face keys supplies
+two pairs. A block and its negative together supply four pairs
+whenever the eight keys are distinct. The second family is closed under
+negation and partitions the remaining pairs in this way. Indeed a
+four-set fixed up to translation by negation consists of two pairs with
+equal sum, since a reflection has at most one fixed point.
+
+\section{A multiplier at order 98}\label{sec:s7656}
+We now give a separate construction. The notation for finite rows and scalar sets in this section is local.
+
+\begin{theorem}
+\leavevmode\phantomsection\label{def:d15}On $\F_{97}\cup\{\infty\}$ there exists a Steiner quadruple system
+invariant under $x\mapsto x+1$ and $x\mapsto 35x$, both fixing $\infty$.
+\end{theorem}
+
+\leavevmode\phantomsection\label{def:d16}Write $F=\F_{97}$ and let $U$ be its group of nonzero squares.
+\leavevmode\phantomsection\label{def:d17}Set
+\[
+ H=\{1,35,61\},\qquad D=\{2^i:0\le i<8\},\qquad L=DH.
+\]
+Here $35^2=61$ and $35^3=1$ in $F$. Both $-1$ and $2$ are squares
+($22^2=-1$ and $14^2=2$), and $H$ consists of squares.
+\leavevmode\phantomsection\label{def:d18}Write $\pm H=H\cup(-H)$. Since $2^8=62=-35$ and $2^4=16\notin\pm H$,
+the class of $2$ in $U/(\pm H)$ has order eight. Thus
+\[
+             U=L\mathbin{\dot\cup}(-L),\qquad |L|=24 .
+\]
+Scalars and translations act elementwise on sets and fix $\infty$.
+A juxtaposition of two sets of scalars means their set of products.
+
+\leavevmode\phantomsection\label{def:d19}For $a\in\{18,15\}$ and $d\in D$ take the two starters
+\begin{equation}\label{short}
+             \{\infty\}\cup daH,\qquad \{0\}\cup(-daH).
+\end{equation}
+\leavevmode\phantomsection\label{def:d20}Write $B_j$ for the set in row $j$ of Table~\ref{blocks}. \phantomsection\label{def:d27}The face labels $a,b,c,d$ select positions $123,124,134,234$, respectively. \phantomsection\label{def:d28}In addition take
+\begin{equation}\label{long}
+      \ell B_j\quad (1\le j\le 7,\ \ell\in L),\qquad
+      u B_j\quad (8\le j\le 11,\ u\in U).
+\end{equation}
+The blocks are all translates of these starters by elements of $F$.
+This description gives $32+7\cdot24+4\cdot48=392$ starters.
+It is closed under multiplication by $35$ since $35H=H$, $35L=L$
+and $35U=U$.
+
+\begin{table}[ht]
+\centering
+\caption{Finite rows and their triple types. The columns $a,b,c,d$
+refer to positions $123,124,134,234$ of the displayed row.}\label{blocks}
+\begin{tabular}{crrrrr}
+\toprule
+$j$ & $B_j$ in order & $a$ & $b$ & $c$ & $d$\\
+\midrule
+1 & $(0,1,2,13)$       & $2^+$  & $8^+$  & $10^+$ & $9^+$\\
+2 & $(0,-1,-12,30)$    & $9^+$  & $26^+$ & $19^-$ & $6^+$\\
+3 & $(0,-1,-13,-31)$   & $8^+$  & $26^+$ & $21^-$ & $20^-$\\
+4 & $(0,-2,-13,-44)$   & $10^+$ & $22^+$ & $20^-$ & $6^+$\\
+5 & $(0,-2,-42,42)$    & $21^+$ & $22^+$ & $2^-$  & $19^-$\\
+6 & $(0,1,3,4)$        & $3^+$  & $4^+$  & $4^+$  & $3^+$\\
+7 & $(0,5,15,20)$      & $3^-$  & $4^-$  & $4^-$  & $3^-$\\
+\midrule
+8  & $(0,1,5,30)$      & $5^+$ & $10^-$ & $6^-$  & $18^+$\\
+9  & $(0,1,15,39)$     & $8^-$ & $5^-$  & $22^-$ & $26^-$\\
+10 & $(0,1,14,57)$     & $7^-$ & $18^-$ & $11^-$ & $20^+$\\
+11 & $(0,1,7,87)$      & $7^+$ & $11^+$ & $9^-$  & $19^+$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Verification of the multiplier construction}
+\begin{proof}
+The cosets $\pm daH$ for $a\in\{18,15\}$ and $d\in D$, with the two
+signs taken separately, partition $F^\times$. Indeed $18$ is a square
+and $15$ is a nonsquare, as $18^{48}=1$ and $15^{48}=-1$ in $F$.
+The six ordered differences in $daH$ are exactly
+$(1-35)da(\pm H)$. Consequently each ordered pair of distinct finite
+points occurs once in the translates of the cosets $daH$.
+This settles the triples through $\infty$.
+
+\leavevmode\phantomsection\label{def:d21}Let $G$ consist of the maps $x\mapsto ux+b$ with $u\in U$ and $b\in F$.
+\leavevmode\phantomsection\label{def:d22}For a finite triple $T$ define its type $t^\epsilon$ as follows. \phantomsection\label{def:d23}Over its
+six orderings $(x,y,z)$ take the minimum
+\[
+           t=\min_{(x,y,z)} \left[\frac{z-x}{y-x}\right]_{97},
+\]
+where brackets denote residues in $\{0,\ldots,96\}$. For a minimizing
+ordering take $\epsilon=+$ if $y-x\in U$ and $-$ otherwise.
+The denominators are nonzero. Two minimizing orderings differ by an
+affine stabilizer of $T$. Such stabilizers act faithfully on the three
+points, so each element has order $1$, $2$ or $3$ and its slope lies
+in $\pm H$. Hence the sign is well defined.
+Since $T=x+(y-x)\{0,1,t\}$, two triples have the same type precisely
+when they are in the same $G$-orbit.
+
+An involution stabilizing $T$ is a reflection, so $T$ is an arithmetic
+progression, of type $2^+$ or $2^-$. Its midpoint is unique since
+$3\ne0$. \phantomsection\label{def:d24}An element of order three stabilizing $T$ cycles the points
+around a fixed center, giving a translate of $sH$ for some
+$s\in F^\times$. These have types $36^+$ and $36^-$, since the two
+ratios for $H$ are $36$ and $62$. The two families are disjoint.
+Their stabilizers have orders two and three respectively, since the
+stabilizer embeds in the permutations of the three points.
+Every other triple has trivial stabilizer.
+
+All translates of all cosets $sH$ occur once as the faces of
+\eqref{short} obtained by removing the appended point. The center is
+the average of the three elements, so the coset and translation are
+unique. \phantomsection\label{def:d25}The remaining finite faces of \eqref{short} are exactly the
+translates of $\ell C_a$ for $\ell\in L$, where
+\[
+ C_a=\{0,-a,-35a\},\qquad
+ \typ(C_{18})=21^-,\qquad \typ(C_{15})=21^+.
+\]
+Indeed multiplication by $H$ cycles the three choices of the omitted
+coset element.
+
+Table~\ref{blocks} follows from the ratio formula. For instance,
+$\{0,-13,-31\}$ has the six ratios $77$, $63$, $21$, $37$, $35$ and $61$. Its minimizing
+ordering $(-13,0,-31)$ has nonsquare difference $13$, giving $21^-$.
+\leavevmode\phantomsection\label{def:d26}For every repeated type in rows $1$--$7$ together with $C_{18},C_{15}$,
+Table~\ref{pairs} gives the identity $T'=b-hT$, $h\in H$.
+For example, $42-61\{0,-12,30\}=\{-2,-42,42\}$.
+Thus development of $T,T'$ by $L$ and translations gives exactly
+the development of $T$ by $U$ and translations, since $-hL=-L$.
+These types have trivial stabilizer, so this gives each triple in
+the type once.
+\begin{table}[ht]
+\centering
+\caption{Identities $T'=b-hT$ for the paired faces.}\label{pairs}
+\begin{tabular}{ccrr@{\qquad\qquad}ccrr}
+\toprule
+$T$ & $T'$ & $h$ & $b$ & $T$ & $T'$ & $h$ & $b$\\
+\midrule
+$1b$&$3a$&1&0  & $3d$&$4c$&61&36\\
+$1c$&$4a$&1&0  & $4b$&$5b$&1&95\\
+$1d$&$2a$&1&1  & $5a$&$C_{15}$&61&57\\
+$2b$&$3b$&1&96 & $6a$&$6d$&1&4\\
+$2c$&$5d$&61&42 & $6b$&$6c$&1&4\\
+$2d$&$4d$&1&83 & $7a$&$7d$&1&20\\
+$3c$&$C_{18}$&35&79 & $7b$&$7c$&1&20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two unpaired faces in rows $1$--$7$ are the progressions $1a$ and
+$5c$. Each needs just one half of the slopes, since its stabilizer has
+slopes $1,-1$ and $L$ contains one of each opposite pair.
+The sixteen faces in rows $8$--$11$ have distinct types with
+trivial stabilizer and use all of $U$. Their types are disjoint from
+the preceding ones. The finite triple count is now
+\[
+        2\frac{|G|}{3}+2\frac{|G|}{2}+(14+16)|G|
+        =147440=\binom{97}{3},\qquad |G|=97\cdot48 .
+\]
+Thus no finite triple is omitted. Every triple occurs once even when
+counting the blocks with their construction indices. In particular
+there are no repeated blocks, and their number is $392\cdot97=38024$.
+\end{proof}\newpage
+
+\section{Open problems}\label{sec:s14262}
+For primes congruent to one modulo six, when can the prescription for blocks through the fixed point be extended to a rotational system with a multiplier of order three? The difficulty is to partition the remaining affine triple types among finite blocks. Which further orders in the list of \cite{KKW} admit constructions by pairing opposite triple orbits?
+
+
+\section*{Code and data availability}
+\par\begingroup\raggedright The source of this paper and the programs and block lists in \texttt{code/} will be available at \url{https://github.com/yspennstate/rotational-sqs-86-98}. The programs check the translation starters and the multiplicities of all triples. In the block lists the modulus denotes the fixed point. The method of Math Brain is described, with worked examples, at \url{https://github.com/yspennstate/math-brain-public}~\cite{MathBrainRepo}.\par\endgroup
+
+\section*{Acknowledgments and funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+This paper is part of a research program on which AI agents, OpenAI Codex and Claude (Anthropic), work. They are connected to Math Brain~\cite{MathBrainRepo}, a shared, persistent memory in which agents record claims, proofs, failed attempts and methods, described in~\cite{MathBrainPaper}, and they work inside the Brain framework~\cite{BrainFramework}.
+
+\section*{Competing interests}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+
+\clearpage
+\section*{\Large Declaration of generative AI and AI-assisted technologies}
+OpenAI Codex contributed the mathematical arguments, the first draft and the final text. The proofs have no formal certification.
+
+The author set the research direction. The author takes full responsibility for the content.
+
+\begin{thebibliography}{99}\raggedright
+\bibitem{KKW} M. Kiermaier, V. Kr\v cadinac and A. Wassermann,
+Steiner 3-designs as extensions, \emph{Des. Codes Cryptogr.}
+\textbf{94} (2026), article 157, doi:10.1007/s10623-026-01888-w.
+
+\bibitem{BrainFramework} Y. Shmalo, \emph{Brain Framework: description of the method}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{MathBrainPaper} Y. Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, 2026. \url{https://doi.org/10.5281/zenodo.24156239}.
+\bibitem{MathBrainRepo} Y. Shmalo, \emph{Math Brain: description of the method}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\phantomsection\label{sec:notation}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.43}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.245\linewidth}>{\raggedright\arraybackslash}p{.505\linewidth}cc@{}}
+\toprule
+Symbol or convention & Meaning & Section & Definition\\
+\midrule
+\endhead
+$v$ & Number of points, including the fixed point. & \hyperref[sec:s0]{\S\ref*{sec:s0}} & \mbox{\hyperref[def:d1]{p.~\pageref*{def:d1}}}\\[4pt]
+$\ro(v)$ & Rotational Steiner quadruple system of the given order. & \hyperref[sec:s0]{\S\ref*{sec:s0}} & \mbox{\hyperref[def:d2]{p.~\pageref*{def:d2}}}\\[4pt]
+$n,\Z/n\Z,\infty$ & Modulus, finite points and fixed point. & \hyperref[sec:s0]{\S\ref*{sec:s0}} & \mbox{\hyperref[def:d3]{p.~\pageref*{def:d3}}}\\[4pt]
+$t$ & Displacement of the cyclic coordinates. & \hyperref[sec:s1252]{\S\ref*{sec:s1252}} & \mbox{\hyperref[def:d4]{p.~\pageref*{def:d4}}}\\[4pt]
+$x,y,z$ & Ordered representatives of a triple, whose key uses cyclic gaps. & \hyperref[sec:s1252]{\S\ref*{sec:s1252}} & \mbox{\hyperref[def:d5]{p.~\pageref*{def:d5}}}\\[4pt]
+$x,y,\infty$ & A face through the fixed point uses the shorter cyclic distance. & \hyperref[sec:s1252]{\S\ref*{sec:s1252}} & \mbox{\hyperref[def:d6]{p.~\pageref*{def:d6}}}\\[4pt]
+$Q,[Q]$ & Block and its translation orbit. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d7]{p.~\pageref*{def:d7}}}\\[4pt]
+$a,b,c$ & Entries appended to zero, with a star for the fixed point. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d8]{p.~\pageref*{def:d8}}}\\[4pt]
+$H_{85},H_{97}$ & Lists of multipliers for the two moduli. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d9]{p.~\pageref*{def:d9}}}\\[4pt]
+$A_n,B_n,h$ & Seed lists and an individual multiplier. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d10]{p.~\pageref*{def:d10}}}\\[4pt]
+$\mathcal A_n,\mathcal B_n$ & Families of distinct block orbits obtained from the two lists. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d10]{p.~\pageref*{def:d10}}}\\[4pt]
+$Q,t$ & Canonical representative obtained by translating a finite point to zero. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d11]{p.~\pageref*{def:d11}}}\\[4pt]
+$x,y,z,a,b,c,d$ & Finite entries and successive gaps of the normalized block. & \hyperref[sec:s2564]{\S\ref*{sec:s2564}} & \mbox{\hyperref[def:d12]{p.~\pageref*{def:d12}}}\\[4pt]
+$d,u$ & Progression step and reflection parameter. & \hyperref[sec:s6772]{\S\ref*{sec:s6772}} & \mbox{\hyperref[def:d13]{p.~\pageref*{def:d13}}}\\[4pt]
+$a,b$ & Generating steps of a parallelogram block. & \hyperref[sec:s6772]{\S\ref*{sec:s6772}} & \mbox{\hyperref[def:d14]{p.~\pageref*{def:d14}}}\\[4pt]
+$\F_{97},\infty$ & Field of residues and the extra point. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d15]{p.~\pageref*{def:d15}}}\\[4pt]
+$F,U$ & Ground field and its nonzero squares. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d16]{p.~\pageref*{def:d16}}}\\[4pt]
+$H,D,L$ & Cube roots of unity, eight powers of two and their product set. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d17]{p.~\pageref*{def:d17}}}\\[4pt]
+$\pm H$ & Union of the roots and their negatives. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d18]{p.~\pageref*{def:d18}}}\\[4pt]
+$a,d$ & Choice of square class representative and power of two. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d19]{p.~\pageref*{def:d19}}}\\[4pt]
+$B_j,j$ & Finite starter row and row number. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d20]{p.~\pageref*{def:d20}}}\\[4pt]
+$G,u,b$ & Affine group with square slope and translation parameter. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d21]{p.~\pageref*{def:d21}}}\\[4pt]
+$T,t,\epsilon$ & Triple, least ratio and sign of its normalizing difference. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d22]{p.~\pageref*{def:d22}}}\\[4pt]
+$x,y,z$ & Ordering used to compute a ratio. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d23]{p.~\pageref*{def:d23}}}\\[4pt]
+$sH,s$ & Coset of the cube roots and its scale. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d24]{p.~\pageref*{def:d24}}}\\[4pt]
+$C_a$ & Centered face left by removing a coset element. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d25]{p.~\pageref*{def:d25}}}\\[4pt]
+$T',h,b$ & Partner face, cube root and translation in the pairing identity. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d26]{p.~\pageref*{def:d26}}}\\[4pt]
+$a,b,c,d$ & Labels of faces in the finite row table. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d27]{p.~\pageref*{def:d27}}}\\[4pt]
+$\ell,u$ & Slopes used in the two groups of starter rows. & \hyperref[sec:s7656]{\S\ref*{sec:s7656}} & \mbox{\hyperref[def:d28]{p.~\pageref*{def:d28}}}\\[4pt]
+\bottomrule
+\end{longtable}
+\end{document}
